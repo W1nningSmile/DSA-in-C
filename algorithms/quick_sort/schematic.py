@@ -5,6 +5,7 @@ arr = [ 11, 9, 12, 7, 3,34,198,192,12,3,0]
 def partition(arr, low, high):
     pivot = arr[high]
     i = low-1 #takes last element arr
+    print(i, high, arr[i], arr[high])
 
     for j in range(low, high): #checks if current value belongs on lower side
         if arr[j] <= pivot:
